@@ -6,7 +6,7 @@
 * python >= 3.8
 
 #### Installation
-* git clone https://github.com/SynBioUC/flapjack.git
+* `git clone https://github.com/SynBioUC/flapjack.git`
 * `cd flapjack/`
-* pip install -e .
+* `pip install -e .`
 * start using this package following the (USER GUIDE LINK)
