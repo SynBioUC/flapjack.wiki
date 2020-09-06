@@ -9,4 +9,4 @@
 * `git clone https://github.com/SynBioUC/flapjack.git`
 * `cd flapjack/`
 * `pip install -e .`
-* start using this package following the (USER GUIDE LINK)
+* start using this package following the notebooks in this repository
