@@ -14,4 +14,4 @@ $ pip install -e .
 </code>
 </pre>
 
-Start using this package following the notebooks in this repository
+Start using this package following the notebooks in this [repository](https://github.com/SynBioUC/flapjack/tree/master/notebooks)
