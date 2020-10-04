@@ -8,9 +8,12 @@
 #### Installation
 <pre>
 <code>
+$ conda create -n flapjack
+$ conda activate flapjack
 $ git clone https://github.com/SynBioUC/flapjack.git
 $ cd flapjack/
 $ pip install -e .
+$ conda install -c plotly plotly-orca 
 </code>
 </pre>
 
