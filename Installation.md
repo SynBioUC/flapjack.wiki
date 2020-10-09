@@ -8,7 +8,7 @@
 #### Installation
 <pre>
 <code>
-$ conda create -n flapjack
+$ conda create -n flapjack python=3
 $ conda activate flapjack
 $ git clone https://github.com/SynBioUC/flapjack.git
 $ cd flapjack/
